@@ -190,3 +190,18 @@ summary{cursor:pointer}
   gap: 12px 36px;
   font-size: 15px;
 }
+
+/* Development page */
+.dev-head{background:#F9C9A0}
+.dev-head p{max-width:42em}
+.dev-tint{background:#FCE3D0}
+.dev-send{background:#43182F;color:#FCE3D0}
+.dev-send .h2{color:#fff}
+.dev-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px 28px}
+.dev-questions{margin:0;padding:0 0 0 1.4em;display:grid;gap:8px;max-width:820px}
+.dev-questions .textarea{margin-top:10px}
+.dev-buttons{display:flex;flex-wrap:wrap;gap:14px}
+.dev-buttons .button{font-family:inherit;line-height:1.4;border:2px solid transparent;cursor:pointer}
+.dev-second{background:transparent;color:#fff;border-color:#FCE3D0!important}
+.dev-second:hover{background:#FCE3D0;color:#43182F}
+.dev-clear{align-self:flex-start;min-height:44px;padding:0;border:0;background:none;color:#FCE3D0;font:inherit;text-decoration:underline;cursor:pointer}
