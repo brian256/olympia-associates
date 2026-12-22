@@ -9,6 +9,7 @@ const LEGAL = {
     <p>I’m John Chris Mpanga, trading as [business name], registration number [number], of [address], Uganda. Olympia &amp; Associates hosts this website. Your agreement is with me, not with them.</p>
     <h3>2. When these terms apply</h3>
     <p>They cover your use of this site and the work I do for you. A one-off job also has a written work order, and repeating work has a written agreement. If they say something different from this page, they come first.</p>
+    <p>You accept them by typing “I approve” for a work order, or “I agree” for an agreement, with your full name, from an email address or number we’ve agreed. That counts as your signature. Once I receive it, the document is fully executed and binds us both. A typed yes can’t replace a power of attorney, a land transfer or any other document that the law requires in a different form.</p>
     <h3>3. What I do</h3>
     <p>I look after property, pay approved bills and run private errands in Kampala, Wakiso, Entebbe and Mukono. Your work order or agreement says what I’ll do, by when and what it costs. Sending me a message or an intake form doesn’t commit either of us.</p>
     <h3>4. What I don’t do</h3>

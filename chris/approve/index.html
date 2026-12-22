@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Approve something from Chris Mpanga</title>
+<meta name="description" content="Type your approval of a work order, agreement or payment, and send it to Chris Mpanga.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Young+Serif&amp;display=swap">
+<link rel="stylesheet" href="../styles.css?v=5">
+</head>
+<body>
+<div class="page">
+<header style="background: #F9C9A0">
+<div class="bar">
+<a class="brand" href="../">Chris Mpanga</a>
+<nav class="nav" aria-label="Main">
+<a class="navlink" href="../#services">Services</a>
+<a class="navlink" href="../#proof">How I report</a>
+<a class="navlink" href="../about/">About</a>
+<a class="navlink" href="../contact/">Contact</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="intake-head">
+<div style="max-width: 880px; margin: 0 auto; padding: 40px 24px clamp(36px, 5vw, 56px); display: flex; flex-direction: column; gap: 18px">
+<h1 class="title">Say yes from wherever you are</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Read what I sent you, then type your approval here. There’s nothing to print, sign or scan.</p>
+</div>
+</section>
+<section class="intake-body">
+<form id="approve" class="wrap-stack" novalidate>
+<fieldset class="intake-group"><legend class="label">What are you saying yes to?</legend><div id="approve-docs" class="sample-tabs"></div></fieldset>
+<div class="intake-part">
+<div class="intake-fields">
+<div class="pair"><label class="label" for="y-ref">Reference number</label><input class="field" id="y-ref" name="ref" type="text" placeholder="At the top of the document" autocomplete="off" required></div>
+<div class="pair"><label class="label" for="y-date">Date on the document</label><input class="field" id="y-date" name="date" type="text" placeholder="15 January 2027" autocomplete="off" required></div>
+<div class="pair" data-payment><label class="label" for="y-amount">Amount and currency</label><input class="field" id="y-amount" name="amount" type="text" autocomplete="off" required></div>
+<div class="pair" data-payment><label class="label" for="y-payee">Who gets paid</label><input class="field" id="y-payee" name="payee" type="text" autocomplete="off" required></div>
+</div>
+<p id="approve-confirm" class="approve-confirm"></p>
+<div class="intake-fields">
+<div class="pair"><label class="label" for="y-phrase">Type <span id="approve-phrase"></span></label><input class="field" id="y-phrase" name="phrase" type="text" autocomplete="off" autocapitalize="sentences" required></div>
+<div class="pair"><label class="label" for="y-name">Your full name</label><input class="field" id="y-name" name="name" type="text" autocomplete="name" required></div>
+</div>
+</div>
+<div class="intake-end">
+<button type="submit" class="cta button">Review and send</button>
+<p id="approve-status" class="plain strong" role="status"></p>
+<p class="plain">You’ll see your approval written out, ready to email or send on WhatsApp. <strong>It counts only once you’ve sent it and I’ve received it.</strong> Send it from the email address or WhatsApp number in the document, so I know it’s you. I’ll confirm in writing.</p>
+<p class="plain">Something not right? Don’t approve it. <a href="../contact/#support">Tell me what needs to change</a>.</p>
+</div>
+</form>
+</section>
+</main>
+<footer style="background: #2E0F20; color: #FCE3D0">
+<div class="footbar">
+<span><strong style="font-family: 'Young Serif', Georgia, serif; font-weight: 400; font-size: 19px; color: #ffffff">Chris Mpanga</strong><br>Your person in Greater Kampala</span>
+<span>[Business registration details]</span>
+<nav class="foot-links" aria-label="Footer">
+<a class="pale navlink" href="#terms" data-legal="terms">Terms</a>
+<a class="pale navlink" href="#privacy" data-legal="privacy">Privacy</a>
+<a class="pale navlink" href="../development/">Development</a>
+<a class="pale navlink" href="https://olympia-associates.ca/">Olympia &amp; Associates</a>
+</nav>
+<a class="pale navlink" href="../contact/">Contact Chris</a>
+</div>
+</footer>
+</div>
+<script src="../legal.js?v=5"></script>
+<script src="../send-dialog.js?v=5"></script>
+<script src="../site.js?v=5"></script>
+<script src="wording.js?v=5"></script>
+<script src="approve.js?v=5"></script>
+</body>
+</html>
