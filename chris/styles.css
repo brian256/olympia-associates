@@ -296,3 +296,12 @@ summary{cursor:pointer}
 /* Approval page */
 .approve-confirm{margin:0;padding:16px 18px;border-radius:10px;background:#43182F;color:#fff}
 #approve-status:empty{display:none}
+
+/* Links that must stand out from the sentence above them */
+.step-link{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;margin-top:14px;padding:8px 16px;border-radius:8px;background:#F9C9A0;color:#43182F;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.step-link:hover{background:#43182F;color:#fff}
+
+/* What a client needs before work starts */
+.before{display:grid;gap:10px;padding:clamp(20px,3vw,30px);border-radius:12px;background:#FCE3D0}
+.before h3{margin:0;font:400 24px/1.25 'Young Serif',Georgia,serif}
+.before p{max-width:46em}

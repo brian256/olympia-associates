@@ -9,13 +9,15 @@ const LEGAL = {
     <p>I’m John Chris Mpanga, trading as [business name], registration number [number], of [address], Uganda. Olympia &amp; Associates hosts this website. Your agreement is with me, not with them.</p>
     <h3>2. When these terms apply</h3>
     <p>They cover your use of this site and the work I do for you. A one-off job also has a written work order, and repeating work has a written agreement. If they say something different from this page, they come first.</p>
-    <p>You accept them by typing “I approve” for a work order, or “I agree” for an agreement, with your full name, from an email address or number we’ve agreed. That counts as your signature. Once I receive it, the document is fully executed and binds us both. A typed yes can’t replace a power of attorney, a land transfer or any other document that the law requires in a different form.</p>
+    <p>You accept them by typing “I approve” for a work order, or “I agree” for an agreement, with your full name, from an email address or number we’ve agreed. That counts as your signature. Once I receive it, the document is fully executed and binds us both.</p>
+    <p>Even then, no work starts until I have a copy of your ID and have checked that it’s genuine.</p>
     <h3>3. What I do</h3>
     <p>I look after property, pay approved bills and run private errands in Kampala, Wakiso, Entebbe and Mukono. Your work order or agreement says what I’ll do, by when and what it costs. Sending me a message or an intake form doesn’t commit either of us.</p>
     <h3>4. What I don’t do</h3>
     <ul>
       <li>I don’t give legal, tax, medical or investment advice.</li>
-      <li>I don’t sign for you, or sell, buy, lease or charge property, without separate written authority.</li>
+      <li>I don’t handle powers of attorney, wills or land transfers. A lawyer does those.</li>
+      <li>I don’t sign in your name, or sell or charge your property.</li>
       <li>I don’t borrow, lend or invest your money.</li>
       <li>I’m not an emergency, security or medical service. In any emergency, call the police on 999 first.</li>
     </ul>
@@ -33,6 +35,7 @@ const LEGAL = {
     <h3>8. No hidden interests</h3>
     <p>I take no commission or gift from anyone connected to your job unless I’ve told you and you’ve agreed in writing.</p>
     <h3>9. What I need from you</h3>
+    <p>Before any work starts, I need a copy of a valid government ID, and I check that it’s genuine. If I can’t confirm it, I don’t start, and I return any money you’ve sent. For a job about property, I also need something that shows it’s yours, or that you may decide on it.</p>
     <p>Tell me the truth about the job, including any dispute over the property or money. Ask me to act only on things you have the right to decide. Answer approval requests in time, because a late answer can delay the work.</p>
     <h3>10. Other people’s work</h3>
     <p>If a job needs a lawyer, surveyor or contractor, you approve them first. They’re responsible for their own work. I’m responsible for the care I take in finding, instructing and checking them.</p>
@@ -65,13 +68,14 @@ const LEGAL = {
     <ul>
       <li>Your name, contact details, city and time zone</li>
       <li>What you tell me about a property, payment or family matter</li>
-      <li>Proof of who you are, once we agree to work together</li>
+      <li>A copy of your ID, with your name, date of birth, ID number, issue and expiry dates, and who issued it, before any work starts</li>
+      <li>Something that shows a property is yours, or that you may decide on it</li>
       <li>Approvals, receipts, statements, photos and reports from each job</li>
       <li>Details of other people a job involves, such as a tenant or a parent</li>
     </ul>
     <p>Money, health and beliefs get extra protection under Ugandan law. Share them only when a job needs them, and never send PINs, passwords or full bank details through this site. You choose what to tell me, but I may not be able to take a job without the facts it depends on.</p>
     <h3>3. Why I use it</h3>
-    <p>To answer you, agree the work, do it, report on it and keep proper accounts. I rely on your consent, on our agreement, or on what the law requires. I don’t use your details for advertising.</p>
+    <p>To answer you, check who you are, agree the work, do it, report on it and keep proper accounts. I rely on your consent, on our agreement, or on what the law requires. I don’t use your details for advertising.</p>
     <h3>4. What this website does</h3>
     <ul>
       <li>The forms write out a message on your own device. Nothing reaches me until you send it.</li>
@@ -84,6 +88,7 @@ const LEGAL = {
       <li>People you’ve named, and only what you’ve said they may know</li>
       <li>People a job needs, such as a school, contractor or lawyer, and only the part they need</li>
       <li>The services I work with: Gmail, WhatsApp and any others listed in your work order or agreement</li>
+      <li>Whoever I need to ask to confirm that your ID is genuine, and only for that</li>
       <li>The authorities, where the law requires it</li>
     </ul>
     <h3>6. AI tools</h3>
@@ -91,9 +96,9 @@ const LEGAL = {
     <h3>7. Outside Uganda</h3>
     <p>Email, messaging and AI services may store information in other countries. Your work order or agreement asks for your consent to that.</p>
     <h3>8. How long I keep it</h3>
-    <p>If we don’t work together, I delete your enquiry after [period]. Client records are kept for [period], then deleted or returned to you.</p>
+    <p>If we don’t work together, I delete your enquiry after [period], and any copy of your ID at once. Client records are kept for [period], then deleted or returned to you.</p>
     <h3>9. Keeping it safe</h3>
-    <p>I keep client records private and limit who can open them. No system is perfect. If your information is lost or seen by someone who shouldn’t have it, I’ll tell you promptly and report it to the Personal Data Protection Office as the law requires.</p>
+    <p>I keep client records private and limit who can open them. The copy of your ID is filed separately from your other papers. I’ll tell you how to send it privately, so please don’t send it through the forms on this site. No system is perfect. If your information is lost or seen by someone who shouldn’t have it, I’ll tell you promptly and report it to the Personal Data Protection Office as the law requires.</p>
     <h3>10. Your rights</h3>
     <p>You can ask to see what I hold, correct it, delete it, or stop me using it. You can also withdraw your consent, though I may then have to stop the work. I’ll answer a request to see your information within 30 days, and a request to stop using it within 14 days. I may need to check who you are first.</p>
     <h3>11. Children</h3>
