@@ -1,56 +1,44 @@
-// Set this to the address that receives form posts. While it is empty, the
-// forms show the draft notice and send nothing.
-const FORM_ENDPOINT = '';
+const CHRIS = { email: 'chrisinkla@gmail.com', whatsapp: '256775887644' };
 
-const show = (root, name, value) =>
-  root.querySelectorAll(`[data-${name}]`).forEach((el) => {
-    const on = el.dataset[name] === value;
+const labelOf = (field) => field.labels[0].textContent.trim();
+
+const showRoute = (form, route) =>
+  form.querySelectorAll('[data-route]').forEach((el) => {
+    const on = el.dataset.route === route;
     el.hidden = !on;
-    if (name === 'route') {
-      // Fields in a hidden route must not block or join the submission.
-      el.querySelectorAll('input, select, textarea, button').forEach((f) => (f.disabled = !on));
-    }
+    // Fields in a hidden route must not block the form or join the message.
+    el.querySelectorAll('input, select, textarea, button').forEach((f) => (f.disabled = !on));
   });
 
-document.querySelectorAll('[data-form]').forEach((form) => {
-  const box = form.closest('section');
-  const radios = [...form.querySelectorAll('input[name=route]')];
+const messageFrom = (form) =>
+  [...form.elements]
+    .filter((f) => f.matches('input, select, textarea') && f.type !== 'radio' && !f.disabled)
+    .filter((f) => (f.type === 'checkbox' ? f.checked : f.value.trim()))
+    .map((f) => (f.type === 'checkbox' ? labelOf(f) : `${labelOf(f)}\n${f.value.trim()}`))
+    .join('\n\n');
 
-  const pick = (route) => {
-    show(form, 'route', route);
-    show(box, 'state', 'open');
-  };
+document.querySelectorAll('[data-form]').forEach((form) => {
+  const radios = [...form.querySelectorAll('input[name=route]')];
+  const chosen = () => radios.find((r) => r.checked);
 
   if (radios.length) {
-    // contact.html#urgent opens the matching route.
+    // contact/#urgent opens the matching route.
     const fromHash = () => {
       const match = radios.find((r) => r.value === location.hash.slice(1));
       if (match) match.checked = true;
-      pick(radios.find((r) => r.checked).value);
+      showRoute(form, chosen().value);
     };
-    radios.forEach((r) => r.addEventListener('change', () => pick(r.value)));
+    radios.forEach((r) => r.addEventListener('change', () => showRoute(form, r.value)));
     addEventListener('hashchange', fromHash);
     fromHash();
   }
 
-  form.addEventListener('submit', async (event) => {
+  form.addEventListener('submit', (event) => {
     event.preventDefault();
-    const status = box.querySelector('[data-state=sent] [role=status]');
-    if (FORM_ENDPOINT) {
-      const [title, text] = [status.querySelector('h2, h3'), status.querySelector('p')];
-      try {
-        const res = await fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form) });
-        if (!res.ok) throw new Error(res.status);
-        title.textContent = 'Chris has your message';
-        text.textContent = 'He will reply to the number or email you gave.';
-        form.reset();
-      } catch {
-        title.textContent = 'Your message did not go through';
-        text.textContent = 'Nothing was lost. Go back to try again, or use the phone number on this page.';
-      }
-    }
-    show(box, 'state', 'sent');
+    const subject = radios.length
+      ? chosen().closest('label').querySelector('strong').textContent
+      : 'Book a private call';
+    const name = form.elements.name.value.trim();
+    sendDialog({ ...CHRIS, subject: `${subject}: ${name}`, text: `${subject}\n\n${messageFrom(form)}` });
   });
-
-  box.querySelector('[data-reset]').addEventListener('click', () => show(box, 'state', 'open'));
 });
