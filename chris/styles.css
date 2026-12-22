@@ -272,3 +272,18 @@ summary{cursor:pointer}
   .intake-part ::placeholder{color:transparent}
 }
 #intake-saved:empty{display:none}
+
+/* What the intake form turns into, and the samples */
+.intake-next{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px 40px}
+.intake-next>div{padding-top:18px;border-top:6px solid #F9C9A0}
+.intake-next h3{margin:0 0 8px;font-size:20px;line-height:1.3}
+.intake-next .navlink{text-decoration:underline}
+.sample-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.sample-tab{border:0;color:#43182F;font:inherit;text-align:left}
+.sample-tab[aria-pressed=true]{background:#43182F;color:#fff}
+#sample-pages{display:grid;gap:18px;overflow-x:auto}
+#sample-pages img{display:block;width:100%;height:auto;background:#fff;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#sample-pages.bigger{justify-content:start}
+#sample-pages.bigger img{width:max(160%,820px);max-width:none}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media print{#sample-pages{display:none}}

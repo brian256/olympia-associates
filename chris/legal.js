@@ -4,13 +4,13 @@ const LEGAL = {
   terms: `
     <h2 id="legal-title" class="h2">Terms of service</h2>
     <p class="plain">Chris Mpanga. Last updated December 2026.</p>
-    <p class="legal-note"><strong>Draft.</strong> A Ugandan advocate still has to review these terms. Until then, the client agreement you sign is what counts.</p>
+    <p class="legal-note"><strong>Draft.</strong> A Ugandan advocate still has to review these terms. Until then, the work order or agreement you approve is what counts.</p>
     <h3>1. Who you’re dealing with</h3>
     <p>I’m John Chris Mpanga, trading as [business name], registration number [number], of [address], Uganda. Olympia &amp; Associates hosts this website. Your agreement is with me, not with them.</p>
     <h3>2. When these terms apply</h3>
-    <p>They cover your use of this site and the work I do for you. Every client also has a written client agreement, and every job has a job order. If they say something different from this page, they come first.</p>
+    <p>They cover your use of this site and the work I do for you. A one-off job also has a written work order, and repeating work has a written agreement. If they say something different from this page, they come first.</p>
     <h3>3. What I do</h3>
-    <p>I look after property, pay approved bills and run private errands in Kampala, Wakiso, Entebbe and Mukono. The job order says what I’ll do, by when and what it costs. Sending me a message or an intake form doesn’t commit either of us.</p>
+    <p>I look after property, pay approved bills and run private errands in Kampala, Wakiso, Entebbe and Mukono. Your work order or agreement says what I’ll do, by when and what it costs. Sending me a message or an intake form doesn’t commit either of us.</p>
     <h3>4. What I don’t do</h3>
     <ul>
       <li>I don’t give legal, tax, medical or investment advice.</li>
@@ -19,13 +19,13 @@ const LEGAL = {
       <li>I’m not an emergency, security or medical service. In any emergency, call the police on 999 first.</li>
     </ul>
     <h3>5. When you can reach me</h3>
-    <p>I answer from 5 am to 9 pm, East Africa Time. Leave a text at other times and I’ll see it within a few hours. Round-the-clock access is a paid option, and applies only if your job order includes it.</p>
+    <p>I answer from 5 am to 9 pm, East Africa Time. Leave a text at other times and I’ll see it within a few hours. Round-the-clock access is a paid option, and applies only if your agreement includes it.</p>
     <h3>6. Fees and expenses</h3>
-    <p>You see the price in writing before any work starts. Expenses are charged at cost, with receipts, up to the limit in your job order. Invoices are due within [7 days].</p>
+    <p>You see the price in writing before any work starts. Expenses are charged at cost, with receipts, up to the limit in your work order or agreement. Invoices are due within [7 days].</p>
     <h3>7. Your money</h3>
     <ul>
       <li>I keep it apart from my own and use it only for payments you’ve approved.</li>
-      <li>I pay nothing until you’ve approved the amount and the payee in writing. The only exception is the emergency limit in your agreement.</li>
+      <li>I pay nothing until you’ve approved the amount and the payee in writing. The only exception is the emergency limit you set in writing.</li>
       <li>You get a receipt for every payment and a regular statement.</li>
       <li>I return unspent money within [14 days] of you asking, less only approved costs.</li>
     </ul>
@@ -40,9 +40,9 @@ const LEGAL = {
     <h3>12. Privacy</h3>
     <p>I don’t discuss your affairs with anyone you haven’t named, including relatives, unless the law requires it. The privacy statement, also in the footer, has the details.</p>
     <h3>13. Responsibility</h3>
-    <p>I’ll act honestly and with reasonable care, and I must make good any money of yours that I misuse or can’t account for. I can’t promise what a court, an office, a contractor or a relative will do. Your client agreement sets any limit on other losses. Nothing here limits liability that the law doesn’t allow to be limited.</p>
+    <p>I’ll act honestly and with reasonable care, and I must make good any money of yours that I misuse or can’t account for. I can’t promise what a court, an office, a contractor or a relative will do. Your work order or agreement sets any limit on other losses. Nothing here limits liability that the law doesn’t allow to be limited.</p>
     <h3>14. Ending the work</h3>
-    <p>Either of us can end the agreement with [30 days’] written notice, or at once if the other seriously breaks it. Within [14 days] I hand over keys, documents and records, return unspent money and send a final statement. You pay for work already done and approved.</p>
+    <p>Either of us can cancel a one-off job in writing at any time. An agreement for repeating work ends with [30 days’] written notice, or at once if the other seriously breaks it. Within [14 days] I hand over keys, documents and records, return unspent money and send a final statement. You pay for work already done and approved.</p>
     <h3>15. If something goes wrong</h3>
     <p>Tell me first. I’ll reply in writing within [5 working days]. If that doesn’t settle it, we try [mediation] before going to court. The laws of Uganda apply.</p>
     <h3>16. Changes</h3>
@@ -82,13 +82,13 @@ const LEGAL = {
     <ul>
       <li>People you’ve named, and only what you’ve said they may know</li>
       <li>People a job needs, such as a school, contractor or lawyer, and only the part they need</li>
-      <li>The services I work with: Gmail, WhatsApp and any others listed in your client agreement</li>
+      <li>The services I work with: Gmail, WhatsApp and any others listed in your work order or agreement</li>
       <li>The authorities, where the law requires it</li>
     </ul>
     <h3>6. AI tools</h3>
-    <p>I may use AI software to sort requests, draft reports and keep records, so it may process your information. Your client agreement names the service and asks for your consent. You can ask me not to use it on a particular matter.</p>
+    <p>I may use AI software to sort requests, draft reports and keep records, so it may process your information. Your work order or agreement names the service and asks for your consent. You can ask me not to use it on a particular matter.</p>
     <h3>7. Outside Uganda</h3>
-    <p>Email, messaging and AI services may store information in other countries. Your client agreement asks for your consent to that.</p>
+    <p>Email, messaging and AI services may store information in other countries. Your work order or agreement asks for your consent to that.</p>
     <h3>8. How long I keep it</h3>
     <p>If we don’t work together, I delete your enquiry after [period]. Client records are kept for [period], then deleted or returned to you.</p>
     <h3>9. Keeping it safe</h3>
