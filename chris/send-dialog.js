@@ -37,7 +37,8 @@ const sendDialog = (() => {
     el('text').value = text;
     el('email').href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${body}`;
     el('whatsapp').href = `https://wa.me/${whatsapp}?text=${body}`;
-    el('status').textContent = '';
+    // Some email and chat apps cut off long links without saying so.
+    el('status').textContent = body.length > 1800 ? 'This is a long message. Copying it is the safest way, because some apps cut off the end.' : '';
     box.showModal();
     el('text').scrollTop = 0;
   };
