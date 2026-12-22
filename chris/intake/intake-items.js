@@ -86,11 +86,12 @@ const INTAKE = {
       long: [['concerns', 'Anything that doesn’t sit right']],
     },
     {
-      title: 'Summary for the job order',
+      title: 'Summary for the paperwork',
       chris: true,
       choices: [
         ['decision', 'Decision', ['Take it on', 'One trial job first', 'Need more facts', 'Say no']],
-        ['service', 'Service on the job order', ['Estate management', 'Financial agent', 'Liaison or private errand', 'More than one']],
+        ['paper', 'Send them a', ['Work order (one-off job)', 'Agreement (repeating work)', 'Both']],
+        ['service', 'Service', ['Estate management', 'Financial agent', 'Liaison or private errand', 'More than one']],
       ],
       fields: [['quote', 'Fee quoted'], ['expenses', 'Expenses, up to'], ['firstdate', 'First visit or job on'], ['follow', 'Follow up by']],
       long: [['open', 'Questions still open']],

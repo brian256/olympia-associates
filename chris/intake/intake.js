@@ -194,6 +194,6 @@
     scrollTo(0, 0);
   });
 
-  if (forChris) el('intake-who').textContent = 'Chris’s copy: it includes the checks and the summary for the job order.';
+  if (forChris) el('intake-who').textContent = 'Chris’s copy: it includes the checks and the summary for the work order or agreement.';
   render();
 }
