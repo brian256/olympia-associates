@@ -23,13 +23,10 @@ const save = () => {
 const filled = () => fields.filter((f) => f.value.trim());
 
 const message = () =>
-  ['Details for my site, from Chris', ...filled().map((f) => `*${f.dataset.label}*\n${f.value.trim()}`)].join('\n\n');
+  ['Details for my site, from Chris', ...filled().map((f) => `${f.dataset.label}\n${f.value.trim()}`)].join('\n\n');
 
 const refresh = (saved = true) => {
   const count = filled().length;
-  const text = encodeURIComponent(message());
-  $('dev-whatsapp').href = `https://wa.me/?text=${text}`;
-  $('dev-email').href = `mailto:hello@olympia-associates.ca?subject=${encodeURIComponent('Details for Chris Mpanga’s site')}&body=${text}`;
   if (!count) $('dev-count').textContent = 'Nothing filled in yet.';
   else
     $('dev-count').textContent =
@@ -46,25 +43,12 @@ refresh();
 
 $('dev-form').addEventListener('submit', (event) => event.preventDefault());
 
-['dev-whatsapp', 'dev-email'].forEach((id) =>
-  $(id).addEventListener('click', (event) => {
-    if (filled().length) return;
-    event.preventDefault();
-    $('dev-count').textContent = 'Fill in at least one answer first.';
-  }),
-);
-
-$('dev-copy').addEventListener('click', async () => {
+$('dev-send').addEventListener('click', () => {
   if (!filled().length) {
     $('dev-count').textContent = 'Fill in at least one answer first.';
     return;
   }
-  try {
-    await navigator.clipboard.writeText(message());
-    $('dev-count').textContent = 'Copied. Paste it into your chat with Brian.';
-  } catch {
-    $('dev-count').textContent = 'Copying didn’t work here. Use WhatsApp or email instead.';
-  }
+  sendDialog({ email: 'hello@olympia-associates.ca', whatsapp: '', subject: 'Details for Chris Mpanga’s site', text: message() });
 });
 
 $('dev-clear').addEventListener('click', () => {

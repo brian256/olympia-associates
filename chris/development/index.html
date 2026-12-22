@@ -8,7 +8,7 @@
 <meta name="description" content="Working page for Chris to send details for the site.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Young+Serif&amp;display=swap">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body>
 <div class="page">
@@ -105,12 +105,8 @@
 <div class="wrap-stack">
 <h2 class="h2">Send what you have to Brian</h2>
 <p id="dev-count" class="lead" role="status">Nothing filled in yet.</p>
-<div class="dev-buttons">
-<a id="dev-whatsapp" class="cta button" href="https://wa.me/" target="_blank" rel="noopener">Send on WhatsApp</a>
-<a id="dev-email" class="button dev-second" href="mailto:hello@olympia-associates.ca">Send by email</a>
-<button id="dev-copy" type="button" class="button dev-second">Copy my answers</button>
-</div>
-<p class="plain">WhatsApp opens with your answers written out. Choose Brian, then press send. If your answers are long, copy them and paste them into the chat. You can send as often as you like.</p>
+<button id="dev-send" type="button" class="cta button dev-open">Review and send</button>
+<p class="plain">You’ll see everything written out in a box. Copy it, then paste it into an email to Brian. You can also open it in your email or WhatsApp. Send as often as you like.</p>
 <button id="dev-clear" type="button" class="dev-clear">Clear my answers from this device</button>
 </div>
 </section>
@@ -124,6 +120,7 @@
 </div>
 </footer>
 </div>
-<script src="development.js"></script>
+<script src="../send-dialog.js?v=2"></script>
+<script src="development.js?v=2"></script>
 </body>
 </html>

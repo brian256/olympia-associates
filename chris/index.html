@@ -8,7 +8,7 @@
 <meta name="description" content="Homes, land, money and private errands looked after for Ugandan families abroad, across Kampala, Wakiso, Entebbe and Mukono.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Young+Serif&amp;display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <div class="page">
@@ -288,17 +288,9 @@
 <h2 style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-weight: 400; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.08; color: #ffffff; text-wrap: balance">What’s the one thing back home you wish you could check today?</h2>
 <p class="lead">Tell me in a sentence or two. I’ll reply personally and we’ll find a time that suits where you live.</p>
 <p class="plain">Already a client, or is it urgent? <a class="pale" href="contact/">Use the contact page</a>.</p>
-<p class="plain">WhatsApp: <strong style="color: #ffffff">[NUMBER]</strong><br>Email: <strong style="color: #ffffff">[EMAIL]</strong></p>
+<p class="plain">WhatsApp: <a class="pale" href="https://wa.me/256775887644">+256 775 887 644</a><br>Email: <a class="pale" href="mailto:chrisinkla@gmail.com">chrisinkla@gmail.com</a><br>Hours: 5 am to 9 pm, East Africa Time</p>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; background: #ffffff; color: #43182F; border-radius: 14px; padding: clamp(22px, 3vw, 34px); box-sizing: border-box">
-<div data-state="sent" hidden>
-<div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
-<h3 style="margin: 0; font-family: 'Young Serif', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.2">This is where your thank-you message goes</h3>
-<p class="plain">The form is a draft, so nothing was sent. Once the site is live, this note will confirm that Chris has the message.</p>
-<button type="button" data-reset style="font: inherit; font-weight: 600; color: #43182F; background: #FCE3D0; border: 0; border-radius: 8px; padding: 12px 20px; min-height: 44px; cursor: pointer">Back to the form</button>
-</div>
-</div>
-<div data-state="open">
 <form class="stack" data-form>
 <div class="pair"><label class="label" for="f-name">Your name</label><input class="field" id="f-name" name="name" type="text" required autocomplete="name"></div>
 <div class="two-up">
@@ -308,8 +300,8 @@
 <div class="pair"><label class="label" for="f-need">I need help with</label><select class="select" id="f-need" name="need"><option>A house, farm or land</option><option>A payment or purchase</option><option>A family or private matter</option><option>Something else</option></select></div>
 <div class="pair"><label class="label" for="f-msg">What’s on your mind?</label><textarea class="textarea" id="f-msg" name="message" rows="4" placeholder="Keep it general if it’s sensitive. We can cover the details on the call."></textarea></div>
 <button class="cta submit" type="submit">Book a private call</button>
+<p style="margin: 0; font-size: 15px">Next, you’ll see your message ready to send by email or WhatsApp. It goes straight to me, and this site keeps no copy.</p>
 </form>
-</div>
 </div>
 </div>
 </section>
@@ -323,6 +315,7 @@
 </div>
 </footer>
 </div>
-<script src="site.js"></script>
+<script src="send-dialog.js?v=2"></script>
+<script src="site.js?v=2"></script>
 </body>
 </html>
