@@ -31,7 +31,7 @@ const INTAKE = {
       title: 'Payments and purchases',
       needs: 'Handle a payment or purchase',
       note: 'Please leave out account numbers, PINs and passwords. We’ll sort those out safely once we’ve agreed the work.',
-      checks: [['payfor', 'What needs paying or buying?', ['School fees', 'Hospital or medicine', 'Building or repairs', 'Rates, rent or utilities', 'Land or a house', 'A vehicle or equipment', 'Something else']]],
+      checks: [['payfor', 'What needs paying or buying?', ['School fees', 'Hospital or medicine', 'Building or repairs', 'Rates, rent or utilities', 'Land or a house (payment only)', 'A vehicle or equipment', 'Something else']]],
       choices: [
         ['payoften', 'How often?', ['Once', 'In stages', 'Every month', 'Every term', 'Not sure']],
         ['paynow', 'Who handles it now?', ['I do, from abroad', 'A relative', 'A caretaker or agent', 'Nobody']],
@@ -81,7 +81,7 @@ const INTAKE = {
       title: 'Checks before saying yes',
       chris: true,
       note: 'For Chris, on or after the first call.',
-      checks: [['checks', 'Done', ['Checked the client’s identity', 'Seen proof they own or may decide on this', 'Asked about disputes and court cases', 'No personal or family link to the people involved', 'Agreed who may and must not know', 'Explained how AI tools are used, and got a yes or no']]],
+      checks: [['checks', 'Done', ['Copy of the client’s ID received and filed privately', 'ID checked and confirmed as genuine', 'ID details added to the work order or agreement', 'Seen proof they own or may decide on this', 'Asked about disputes and court cases', 'No personal or family link to the people involved', 'Agreed who may and must not know', 'Explained how AI tools are used, and got a yes or no']]],
       choices: [['expert', 'Needs an expert first', ['No', 'Advocate', 'Surveyor', 'Valuer', 'Other']]],
       long: [['concerns', 'Anything that doesn’t sit right']],
     },
