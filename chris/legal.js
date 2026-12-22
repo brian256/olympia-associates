@@ -87,7 +87,7 @@ const LEGAL = {
     <ul>
       <li>People you’ve named, and only what you’ve said they may know</li>
       <li>People a job needs, such as a school, contractor or lawyer, and only the part they need</li>
-      <li>The services I work with: Gmail, WhatsApp and any others listed in your work order or agreement</li>
+      <li>The services I work with: Gmail, WhatsApp, the cloud service that holds private uploads, and any others listed in your work order or agreement</li>
       <li>Whoever I need to ask to confirm that your ID is genuine, and only for that</li>
       <li>The authorities, where the law requires it</li>
     </ul>
@@ -98,7 +98,7 @@ const LEGAL = {
     <h3>8. How long I keep it</h3>
     <p>If we don’t work together, I delete your enquiry after [period], and any copy of your ID at once. Client records are kept for [period], then deleted or returned to you.</p>
     <h3>9. Keeping it safe</h3>
-    <p>I keep client records private and limit who can open them. The copy of your ID is filed separately from your other papers. I’ll tell you how to send it privately, so please don’t send it through the forms on this site. No system is perfect. If your information is lost or seen by someone who shouldn’t have it, I’ll tell you promptly and report it to the Personal Data Protection Office as the law requires.</p>
+    <p>I keep client records private and limit who can open them. The copy of your ID is filed separately from your other papers. You send it through a private upload link, which opens with a one-time code sent to your email. Please don’t send it through the forms on this site, or by WhatsApp or email. No system is perfect. If your information is lost or seen by someone who shouldn’t have it, I’ll tell you promptly and report it to the Personal Data Protection Office as the law requires.</p>
     <h3>10. Your rights</h3>
     <p>You can ask to see what I hold, correct it, delete it, or stop me using it. You can also withdraw your consent, though I may then have to stop the work. I’ll answer a request to see your information within 30 days, and a request to stop using it within 14 days. I may need to check who you are first.</p>
     <h3>11. Children</h3>
